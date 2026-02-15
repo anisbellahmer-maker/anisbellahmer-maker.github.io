@@ -2,22 +2,29 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>Anis Bellahmer | Demo Site</title>
+  <title>Anis Game Store | Demo</title>
   <style>
     body {
       font-family: Arial, sans-serif;
-      background: linear-gradient(to right, #141e30, #243b55);
+      background: #1b1b1b;
       color: white;
       text-align: center;
-      padding-top: 100px;
+      margin: 0;
+      padding: 0;
     }
-    h1 {
-      font-size: 40px;
+
+    header {
+      background: #ff3c00;
+      padding: 20px 0;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 1px;
     }
-    p {
-      font-size: 20px;
-      opacity: 0.8;
+
+    .container {
+      padding: 20px;
     }
+
     button {
       padding: 12px 25px;
       font-size: 18px;
@@ -25,17 +32,85 @@
       border: none;
       border-radius: 5px;
       cursor: pointer;
+      margin-top: 20px;
     }
     button:hover {
       background: #0072ff;
     }
+
+    .demo-section {
+      display: none; /* مخفي في البداية */
+      margin-top: 30px;
+    }
+
+    .game-card {
+      background: #2a2a2a;
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      width: 200px;
+    }
+
+    .game-card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .game-card p {
+      margin: 10px 0 0 0;
+      font-size: 16px;
+      color: #fff;
+    }
+
+    .ads {
+      background: #ff7f50;
+      color: black;
+      padding: 10px;
+      margin: 20px auto;
+      width: 80%;
+      border-radius: 5px;
+    }
+
   </style>
 </head>
 <body>
 
-<h1>Anis Bellahmer</h1>
-<p>Digital Product Demo Project</p>
-<button>View Demo</button>
+<header>Anis Game Store</header>
+
+<div class="container">
+  <h1>Welcome to the Demo Store</h1>
+  <p>Click below to see featured games and offers!</p>
+  <button onclick="showDemo()">View Demo</button>
+
+  <div class="demo-section" id="demo">
+    <!-- إعلانات -->
+    <div class="ads">🔥 Special Offer: Buy 2 Games, Get 1 Free!</div>
+    <div class="ads">🎮 New Release: CyberBattle 2026!</div>
+
+    <!-- صور ألعاب -->
+    <div class="game-card">
+      <img src="https://via.placeholder.com/200x250?text=Game+1" alt="Game 1">
+      <p>Game 1 - Action Adventure</p>
+    </div>
+
+    <div class="game-card">
+      <img src="https://via.placeholder.com/200x250?text=Game+2" alt="Game 2">
+      <p>Game 2 - Racing</p>
+    </div>
+
+    <div class="game-card">
+      <img src="https://via.placeholder.com/200x250?text=Game+3" alt="Game 3">
+      <p>Game 3 - Strategy</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  function showDemo() {
+    document.getElementById("demo").style.display = "block";
+  }
+</script>
 
 </body>
 </html>
